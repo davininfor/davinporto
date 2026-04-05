@@ -1,0 +1,49 @@
+{
+  "personalInfo": {
+    "name": "Davin Pangestu Kusumo",
+    "tagline": "Aspiring Developer & Esports Enthusiast",
+    "email": "dpangestuk@gmail.com",
+    "instagram": "@davinpangestuu",
+    "whatsapp": "081218811217",
+    "github": "https://github.com/davininfor",
+    "profileImage": "/profilevin.jpeg",
+    "bio": "I am a passionate developer with a deep interest in building modern web applications and exploring the world of esports. My journey in tech is driven by a desire to create impactful digital experiences, while my competitive spirit finds its home in the high-stakes world of PUBG mobile."
+  },
+  "achievements": [
+    {
+      "title": "Juara 3 SMALACUP 2k25",
+      "category": "ESPORT PUBG Tournament",
+      "year": "2025",
+      "image": "/smalacup.jpeg",
+      "description": "Achieved 3rd place in the prestigious SMALACUP 2k25 PUBG Mobile tournament, demonstrating strategic prowess and teamwork."
+    }
+  ],
+  "skills": [
+    { "name": "React.js", "level": "Advanced" },
+    { "name": "TypeScript", "level": "Intermediate" },
+    { "name": "Tailwind CSS", "level": "Advanced" },
+    { "name": "Node.js", "level": "Intermediate" },
+    { "name": "Express", "level": "Intermediate" },
+    { "name": "UI/UX Design", "level": "Intermediate" }
+  ],
+  "portfolio": [
+    {
+      "title": "Esports Dashboard",
+      "description": "A comprehensive dashboard for tracking tournament statistics and player performance.",
+      "tags": ["React", "Tailwind", "Framer Motion"],
+      "link": "#"
+    },
+    {
+      "title": "Personal Brand Site",
+      "description": "A high-end portfolio website with glassmorphism and smooth animations.",
+      "tags": ["Vite", "React", "Express"],
+      "link": "#"
+    },
+    {
+      "title": "Gaming Community Hub",
+      "description": "A social platform for gamers to connect, share clips, and organize scrims.",
+      "tags": ["TypeScript", "Node.js", "MongoDB"],
+      "link": "#"
+    }
+  ]
+}
