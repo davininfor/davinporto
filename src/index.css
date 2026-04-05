@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-maroon: #800000;
+  --color-burgundy: #4a0404;
+  --color-dark: #0a0a0a;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-dark text-white font-sans antialiased selection:bg-maroon selection:text-white;
+  }
+}
+
+.glass {
+  @apply bg-white/5 backdrop-blur-md border border-white/10;
+}
+
+.glass-maroon {
+  @apply bg-maroon/10 backdrop-blur-md border border-maroon/20;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-white to-maroon;
+}
+
+.glow-maroon {
+  box-shadow: 0 0 20px rgba(128, 0, 0, 0.3);
+}
+
+.glow-maroon-hover:hover {
+  box-shadow: 0 0 30px rgba(128, 0, 0, 0.5);
+}
